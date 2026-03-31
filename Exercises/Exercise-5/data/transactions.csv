@@ -1,3 +1,0 @@
-transaction_id, transaction_date, product_id, product_code, product_description, quantity, account_id
-a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11, 2022/06/01, 345, 01, Widget Medium, 5, 4321
-f47ac10b-58cc-4372-a567-0e02b2c3d479, 2022/06/02, 241, 02, Widget Large, 1, 5677

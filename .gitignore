@@ -2,3 +2,7 @@
 *.DS_Store*
 *postgres-data*
 .claude
+**/downloads/*.csv
+**/data/*.csv
+Exercises/Exercise-2/csv_target.csv
+Exercises/Exercise-6/reports/
