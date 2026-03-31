@@ -1,2 +1,4 @@
 pytest
-duckdb
+duckdb==0.10.0
+pandas
+numpy

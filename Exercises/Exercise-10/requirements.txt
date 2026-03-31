@@ -1,2 +1,3 @@
 pytest
-great-expectations
+great-expectations==0.14.13
+pyspark==3.5.0
